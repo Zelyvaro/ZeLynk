@@ -139,7 +139,7 @@ jobs:
           }
           if ($LASTEXITCODE -ne 0) { throw "gh release a échoué" }
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: windows-packages
